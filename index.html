@@ -142,8 +142,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--mor)}
 <label for="f9"><i>09</i>Uzmanlık alanınız</label><select id="f9" name="Uzmanlık" aria-describedby="h9" required><option value="">Seçiniz</option><option>Drag</option><option>Drift</option><option>Tasarım</option><option>Roleplay</option><option>Park</option></select><span class="hata" id="h9"></span>
 <label for="f10"><i>10</i>ROYAL NEXUS'a katılma gerekçeniz</label><textarea id="f10" name="Katılma gerekçesi" aria-describedby="h10" required rows="5" maxlength="800"></textarea><div class="not"><span>En az 20 karakter</span><span id="harf">0 / 800</span></div><span class="hata" id="h10"></span>
 </fieldset>
-      <label class="onay"><input type="checkbox" id="onay" required aria-describedby="honay"><span>Verdiğim bilgilerin doğru olduğunu ve başvurumun değerlendirilmesi amacıyla FormSubmit hizmeti aracılığıyla klan yönetimine e-postayla iletilmesini onaylıyorum.</span></label><span class="hata" id="honay"></span>
-      <input class="tuzak" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="onay"><input type="checkbox" id="onay" required aria-describedby="honay"><span>Verdiğim bilgilerin doğru olduğunu ve başvurumun değerlendirilmesi amacıyla Formspree hizmeti aracılığıyla klan yönetimine e-postayla iletilmesini onaylıyorum.</span></label><span class="hata" id="honay"></span>
+      <input class="tuzak" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button id="gonder" type="submit">BAŞVURUYU GÖNDER</button>
       <p id="durum" role="alert"></p>
       <button type="button" class="ikinci" id="kopyala" hidden>BAŞVURU METNİNİ KOPYALA</button>
@@ -166,7 +166,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--mor)}
 <footer>İletişim: <a href="https://www.instagram.com/swezrnx/" target="_blank" rel="noopener">Instagram @swezrnx</a><br>ROYAL NEXUS bağımsız bir oyuncu klanıdır; oyunun geliştiricisiyle resmi bağlantısı yoktur.</footer>
 <script>
 "use strict";
-const EPOSTA = "yasinresule@gmail.com";
+const FORM_ADRESI = "https://formspree.io/f/mqpbkqbw";
 const TASLAK = "rn-taslak", SON = "rn-son-gonderim", BEKLEME = 60000;
 const $ = id => document.getElementById(id);
 const form = $("form"), btn = $("gonder"), durum = $("durum");
@@ -269,7 +269,7 @@ form.addEventListener("submit", async e => {
   $("honay").textContent = onayli ? "" : "Göndermek için onay vermelisiniz.";
   if (!onayli && !ilk) ilk = $("onay");
   if (ilk) { durum.textContent = "Lütfen işaretli alanları kontrol ediniz."; ilk.focus(); return; }
-  if (form.elements._honey.value) return;
+  if (form.elements._gotcha.value) return;
   const kalan = BEKLEME - (Date.now() - Number(depo.al(SON) || 0));
   if (kalan > 0 && kalan <= BEKLEME) { durum.textContent = "Yeni bir başvuru için " + Math.ceil(kalan / 1000) + " saniye bekleyiniz."; return; }
 
@@ -282,16 +282,14 @@ form.addEventListener("submit", async e => {
     const veri = topla();
     veri["Başvuru No"] = kod;
     veri._subject = "ROYAL NEXUS | Yeni Başvuru: " + veri["Oyun içi isim"] + " (" + kod + ")";
-    veri._template = "table";
-    veri._honey = "";
-    const r = await fetch("https://formsubmit.co/ajax/" + EPOSTA, {
+    const r = await fetch(FORM_ADRESI, {
       method: "POST",
       headers: {"Content-Type":"application/json", Accept:"application/json"},
       body: JSON.stringify(veri),
       signal: kontrol.signal
     });
     const s = await r.json();
-    if (!r.ok || String(s.success) !== "true") throw new Error("red");
+    if (!r.ok || s.ok !== true) throw new Error("red");
     depo.yaz(SON, String(Date.now()));
     sifirla(); gonderildi = true;
     $("kabul").checked = false; $("ileriBtn").disabled = true;
