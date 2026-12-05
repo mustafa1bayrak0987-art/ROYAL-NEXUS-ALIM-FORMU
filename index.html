@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0718">
+<meta name="description" content="ROYAL NEXUS resmi klan başvuru sitesi">
+<title>ROYAL NEXUS | Resmi Klan Başvurusu</title>
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="ROYAL NEXUS | Resmi Klan Başvurusu">
+<meta property="og:description" content="Car Parking Multiplayer klanı ROYAL NEXUS'a başvurun.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 132'%3E%3Cpath d='M60 3 114 22v46c0 31-22 50-54 61C28 118 6 99 6 68V22Z' fill='%230a0f1c' stroke='%23c9a85c' stroke-width='6'/%3E%3Cpath d='M34 54 47 65 60 42 73 65 86 54 80 85H40Z' fill='%23c9a85c'/%3E%3C/svg%3E">
+<style>
+:root{--g:#c9a85c;--bg:#0a0f1c;--p:#111829;--l:#27314a;--t:#eef0f5;--m:#9aa3b8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--t);font:16px/1.65 system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,h3,.marka{font-family:Georgia,"Noto Serif",serif;font-weight:400}
+header,footer{padding:18px 22px;text-align:center;border-color:var(--l);border-style:solid;border-width:0}
+header{border-bottom-width:1px}.marka{letter-spacing:5px;color:var(--g);font-size:.95rem}
+footer{border-top-width:1px;font-size:.78rem;color:var(--m);margin-top:48px}
+a{color:var(--g)}
+main{width:100%;max-width:620px;margin:auto;padding:0 22px;flex:1}
+section{animation:ac .5s both}@keyframes ac{from{opacity:0;transform:translateY(10px)}}
+[hidden]{display:none!important}
+.giris{text-align:center;padding-top:56px}
+.logo{width:112px;color:var(--g)}
+h1{font-size:clamp(2.1rem,10vw,3.8rem);letter-spacing:4px;line-height:1.25;margin-top:26px}
+.cizgi{width:64px;height:1px;background:var(--g);margin:20px auto}
+.ust{color:var(--g);font-size:.74rem;letter-spacing:3px;text-transform:uppercase}
+.metin{color:var(--m);max-width:420px;margin:0 auto}
+button{display:block;width:100%;margin-top:26px;padding:16px;border:1px solid var(--g);border-radius:3px;background:var(--g);color:#0a0f1c;font:600 .85rem system-ui;letter-spacing:2px;cursor:pointer}
+button.ikinci{background:none;color:var(--g);margin-top:12px}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.adim{display:flex;gap:8px;list-style:none;margin-top:28px;font-size:.72rem;letter-spacing:1px;color:var(--m);text-transform:uppercase}
+.adim li{flex:1;border-top:2px solid var(--l);padding-top:8px}.adim .on{border-color:var(--g);color:var(--g)}
+h2{font-size:1.85rem;margin:30px 0 6px}
+.kurallar{list-style:none;counter-reset:m;margin-top:22px}
+.kurallar li{counter-increment:m;background:var(--p);border:1px solid var(--l);border-left:2px solid var(--g);padding:15px 18px;margin-bottom:10px}
+.kurallar h3{font-size:1.02rem}.kurallar h3:before{content:"Madde " counter(m) " · ";color:var(--g)}
+.kurallar p{color:var(--m);font-size:.93rem}
+form{background:var(--p);border:1px solid var(--l);padding:4px 18px 24px;margin-top:22px}
+label{display:block;margin-top:22px;font-size:.93rem}
+label i{font:italic .85rem Georgia,serif;color:var(--g);margin-right:10px}
+input,select,textarea{width:100%;margin-top:8px;padding:13px;background:var(--bg);color:var(--t);border:1px solid var(--l);border-radius:3px;font:16px system-ui}
+.onay{display:flex;gap:12px;align-items:flex-start;color:var(--m);font-size:.85rem}
+.onay input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--g)}
+.tuzak{position:absolute;left:-9999px}
+#durum{margin-top:14px;text-align:center;color:#ff9d9d}
+body{background:radial-gradient(900px 480px at 50% -120px,#1b2542,transparent 70%),var(--bg)}
+header{position:sticky;top:0;z-index:5;background:rgba(10,15,28,.94)}
+h1,h2{overflow-wrap:break-word}h2:focus{outline:none}
+.logo{filter:drop-shadow(0 0 22px rgba(201,168,92,.35))}
+button{min-height:52px;transition:filter .2s,transform .1s}button:not(:disabled):hover{filter:brightness(1.12)}button:not(:disabled):active{transform:scale(.99)}
+.bilgi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:34px;list-style:none}
+.bilgi li{background:var(--p);border:1px solid var(--l);border-top-color:var(--g);padding:14px 6px;font-size:.76rem;color:var(--m)}
+.bilgi b{display:block;font:400 1.05rem Georgia,serif;color:var(--g)}
+fieldset{border:0;min-width:0}legend{width:100%;padding-top:22px;color:var(--g);font:400 1.1rem Georgia,serif;border-bottom:1px solid var(--l);float:left}legend+*{clear:both}
+textarea{resize:vertical;min-height:120px}
+[aria-invalid="true"]{border-color:#ff9d9d}
+.hata{display:block;color:#ff9d9d;font-size:.8rem;margin-top:5px}.hata:empty{display:none}
+.not{display:flex;justify-content:space-between;gap:12px;color:var(--m);font-size:.75rem;margin-top:5px}
+.ilerleme{margin-top:20px;font-size:.8rem;color:var(--m)}
+progress{display:block;width:100%;height:4px;margin-top:6px;border:0;background:var(--l);appearance:none;-webkit-appearance:none}
+progress::-webkit-progress-bar{background:var(--l)}progress::-webkit-progress-value{background:var(--g)}progress::-moz-progress-bar{background:var(--g)}
+.kod{display:inline-block;margin-top:20px;padding:10px 18px;border:1px dashed var(--g);color:var(--g);font:600 1.05rem ui-monospace,monospace;letter-spacing:2px;user-select:all}
+@media(max-width:340px){.bilgi{grid-template-columns:1fr}.adim{font-size:.62rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Kraliyet teması */
+:root{--g:#f0c96a;--bg:#0b0718;--p:#171030;--l:#352a5e;--t:#f6f3ff;--m:#b4abd1;--mor:#8b5cf6;--mavi:#38bdf8}
+body{background:radial-gradient(700px 520px at 15% -80px,rgba(139,92,246,.38),transparent 70%),radial-gradient(600px 480px at 100% 220px,rgba(56,189,248,.18),transparent 70%),var(--bg)}
+header{background:rgba(11,7,24,.94)}
+.giris{padding-top:40px}
+.logo{width:128px;color:var(--g);filter:drop-shadow(0 0 28px rgba(139,92,246,.85));animation:yuz 5s ease-in-out infinite}@keyframes yuz{50%{transform:translateY(-8px)}}
+h1{font-weight:700;background:linear-gradient(100deg,#fff3cc,#f0c96a 40%,#c4a1ff 75%,#7dd3fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cizgi{width:140px;height:2px;background:linear-gradient(90deg,transparent,var(--mor),var(--g),var(--mavi),transparent)}
+button{border:0;border-radius:12px;background:linear-gradient(100deg,#ffe29a,#f0c96a 55%,#d99f3d);color:#160d2b;box-shadow:0 10px 28px -10px rgba(240,201,106,.65)}
+button.ikinci{border:1px solid var(--l);background:rgba(139,92,246,.1);box-shadow:none;color:var(--g)}
+.bilgi li,.kurallar li,form,.kisi{background:linear-gradient(160deg,rgba(139,92,246,.17),rgba(23,16,48,.92));border:1px solid var(--l);border-radius:14px}
+.bilgi li{border-top:2px solid var(--mor)}.kurallar li{border-left:3px solid var(--g)}
+input,select,textarea{border-radius:10px;background:#0e0920}
+input:focus,select:focus,textarea:focus{border-color:var(--mor)}
+.yonetim{margin-top:36px}.yonetim h2{font-size:1.35rem;margin:0 0 14px}
+.kisiler{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kisi{display:block;padding:20px 8px;text-decoration:none;color:var(--t);transition:transform .2s,border-color .2s}
+.kisi:hover{transform:translateY(-3px);border-color:var(--g)}
+.avatar{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 12px;border-radius:50%;background:linear-gradient(135deg,var(--g),var(--mor));font:700 1.5rem Georgia,serif;color:#160d2b}
+.kisi small{display:block;color:var(--g);font-size:.68rem;letter-spacing:2px}
+.kisi strong{display:block;margin-top:4px;font-size:.98rem;overflow-wrap:anywhere}
+.etiketler{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px;list-style:none}
+.etiketler li{padding:6px 14px;border:1px solid var(--l);border-radius:99px;background:rgba(56,189,248,.09);font-size:.82rem}
+</style>
+</head>
+<body>
+<header><div class="marka">ROYAL NEXUS</div></header>
+<main>
+  <noscript><p style="text-align:center;margin-top:24px">Başvuru yapabilmek için tarayıcınızda JavaScript açık olmalıdır.</p></noscript>
+  <section id="anasayfa" class="giris">
+    <svg class="logo" viewBox="0 0 120 132" aria-hidden="true"><path d="M60 3 114 22v46c0 31-22 50-54 61C28 118 6 99 6 68V22Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M60 11 106 27v41c0 26-18 42-46 53-28-11-46-27-46-53V27Z" fill="none" stroke="currentColor" stroke-width=".8"/><path d="M34 54 47 65 60 42 73 65 86 54 80 79H40Z" fill="currentColor"/><path d="M40 85h40" stroke="currentColor" stroke-width="3"/></svg>
+    <h1>ROYAL NEXUS</h1>
+    <div class="cizgi"></div>
+    <p class="ust">Resmi Klan Başvuru Portalı</p>
+    <p class="metin" style="margin-top:18px">ROYAL NEXUS, <span lang="en">Car Parking Multiplayer</span> oyuncularına yönelik, saygı ve disiplin esasına dayanan global bir klandır.</p>
+    <ul class="bilgi"><li><b>Saygı</b>Seviyeli ve düzenli topluluk</li><li><b>Disiplin</b>Açık ve net klan tüzüğü</li><li><b>Global</b>Her ülkeden başvuruya açık</li></ul>
+    <button type="button" id="basvurBtn">BAŞVURU YAP</button>
+    <div class="yonetim"><h2>Klan Yönetimi</h2><div class="kisiler"><a class="kisi" href="https://www.instagram.com/swezrnx/" target="_blank" rel="noopener"><span class="avatar" aria-hidden="true">S</span><small>KLAN SAHİBİ</small><strong>@swezrnx</strong></a><a class="kisi" href="https://www.instagram.com/waxyrnx/" target="_blank" rel="noopener"><span class="avatar" aria-hidden="true">W</span><small>KURUCU</small><strong>@waxyrnx</strong></a></div></div>
+    <div class="yonetim"><h2>Uzmanlık Alanları</h2><ul class="etiketler"><li>Drag</li><li>Drift</li><li>Tasarım</li><li>Roleplay</li><li>Park</li></ul></div>
+    <button type="button" class="ikinci" id="basvurAlt">HEMEN BAŞVUR</button>
+  </section>
+
+  <section id="kurallar" hidden>
+    <ol class="adim"><li class="on">1. Kurallar</li><li>2. Başvuru</li><li>3. Sonuç</li></ol>
+    <h2>Klan Tüzüğü</h2>
+    <p class="metin" style="margin:0">Başvuruya geçmeden önce aşağıdaki maddeleri dikkatle okuyunuz.</p>
+    <ol class="kurallar"><li><h3>Saygı</h3><p>Tüm üyelere ve oyunculara karşı saygılı bir üslup kullanılır.</p></li><li><h3>İletişim</h3><p>Küfür, hakaret, ayrımcılık ve gereksiz mesaj gönderimi (spam) yasaktır.</p></li><li><h3>Adil Oyun</h3><p>Hile, izinsiz mod ve oyun hatalarının istismarı yasaktır.</p></li><li><h3>Tartışma Konuları</h3><p>Klan içinde din ve siyaset tartışması yapılmaz.</p></li><li><h3>Reklam</h3><p>Başka klanların veya hesapların izinsiz reklamı yapılamaz.</p></li><li><h3>Sürüş Disiplini</h3><p>Kasıtlı çarpma, yol kapatma ve buluşmaları sabote etme yasaktır.</p></li><li><h3>Katılım</h3><p>Üyelerden klan etkinliklerine imkânları ölçüsünde katılmaları beklenir.</p></li><li><h3>Bilgilendirme</h3><p>Uzun süre aktif olamayacak üyeler yönetimi önceden bilgilendirir.</p></li><li><h3>Yaptırım</h3><p>Kuralları ihlal eden üyeler yönetim kararıyla klandan çıkarılabilir.</p></li></ol>
+    <label class="onay"><input type="checkbox" id="kabul">Klan tüzüğünü okudum ve tüm maddeleri kabul ediyorum.</label>
+    <button type="button" id="ileriBtn" disabled>İLERİ</button>
+    <button type="button" class="ikinci" id="anaBtn">ANA SAYFA</button>
+  </section>
+
+  <section id="basvuru" hidden>
+    <ol class="adim"><li class="on">1. Kurallar</li><li class="on">2. Başvuru</li><li>3. Sonuç</li></ol>
+    <h2>Üyelik Başvuru Formu</h2>
+    <p class="metin" style="margin:0">Tüm alanlar zorunludur. Şifre veya hesap giriş bilgisi paylaşmayınız.</p>
+    <div class="ilerleme"><span id="sayac" aria-live="polite">0 / 10 alan tamamlandı</span><progress id="cubuk" max="10" value="0" aria-label="Form ilerlemesi"></progress></div>
+    <form id="form" novalidate>
+<fieldset><legend>Oyuncu Bilgileri</legend>
+<label for="f1"><i>01</i>Oyun içi isminiz</label><input id="f1" name="Oyun içi isim" aria-describedby="h1" required maxlength="40" autocomplete="off"><span class="hata" id="h1"></span>
+<label for="f2"><i>02</i>CPM oyuncu ID numaranız</label><input id="f2" name="Oyuncu ID" aria-describedby="h2" required maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false"><span class="hata" id="h2"></span>
+<label for="f3"><i>03</i>Oyun rankınız</label><input id="f3" name="Rank" aria-describedby="h3" required maxlength="40" autocomplete="off"><span class="hata" id="h3"></span>
+<label for="f4"><i>04</i>Yaşınız</label><input id="f4" name="Yaş" aria-describedby="h4" required maxlength="2" inputmode="numeric" autocomplete="off"><span class="hata" id="h4"></span>
+</fieldset>
+<fieldset><legend>İletişim</legend>
+<label for="f5"><i>05</i>Instagram kullanıcı adınız</label><input id="f5" name="Instagram" aria-describedby="h5" required maxlength="31" placeholder="@kullaniciadi" autocomplete="off" autocapitalize="none" spellcheck="false"><span class="hata" id="h5"></span>
+<label for="f6"><i>06</i>Bulunduğunuz ülke</label><input id="f6" name="Ülke" aria-describedby="h6" required maxlength="60" autocomplete="country-name"><span class="hata" id="h6"></span>
+</fieldset>
+<fieldset><legend>Klan Profili</legend>
+<label for="f7"><i>07</i>CPM deneyim süreniz</label><select id="f7" name="Deneyim" aria-describedby="h7" required><option value="">Seçiniz</option><option>6 aydan az</option><option>6 ay - 1 yıl</option><option>1 - 3 yıl</option><option>3 yıldan fazla</option></select><span class="hata" id="h7"></span>
+<label for="f8"><i>08</i>Günlük ortalama aktiflik süreniz</label><select id="f8" name="Aktiflik" aria-describedby="h8" required><option value="">Seçiniz</option><option>1 saatten az</option><option>1 - 3 saat</option><option>3 saatten fazla</option></select><span class="hata" id="h8"></span>
+<label for="f9"><i>09</i>Uzmanlık alanınız</label><select id="f9" name="Uzmanlık" aria-describedby="h9" required><option value="">Seçiniz</option><option>Drag</option><option>Drift</option><option>Tasarım</option><option>Roleplay</option><option>Park</option></select><span class="hata" id="h9"></span>
+<label for="f10"><i>10</i>ROYAL NEXUS'a katılma gerekçeniz</label><textarea id="f10" name="Katılma gerekçesi" aria-describedby="h10" required rows="5" maxlength="800"></textarea><div class="not"><span>En az 20 karakter</span><span id="harf">0 / 800</span></div><span class="hata" id="h10"></span>
+</fieldset>
+      <label class="onay"><input type="checkbox" id="onay" required aria-describedby="honay"><span>Verdiğim bilgilerin doğru olduğunu ve başvurumun değerlendirilmesi amacıyla FormSubmit hizmeti aracılığıyla klan yönetimine e-postayla iletilmesini onaylıyorum.</span></label><span class="hata" id="honay"></span>
+      <input class="tuzak" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button id="gonder" type="submit">BAŞVURUYU GÖNDER</button>
+      <p id="durum" role="alert"></p>
+      <button type="button" class="ikinci" id="kopyala" hidden>BAŞVURU METNİNİ KOPYALA</button>
+      <p class="not">Yanıtlarınız gönderilene kadar bu cihazda taslak olarak saklanır.</p>
+      <button type="button" class="ikinci" id="temizle">TASLAĞI TEMİZLE</button>
+    </form>
+    <button type="button" class="ikinci" id="geriBtn">GERİ</button>
+  </section>
+
+  <section id="sonuc" class="giris" hidden>
+    <ol class="adim"><li class="on">1. Kurallar</li><li class="on">2. Başvuru</li><li class="on">3. Sonuç</li></ol>
+    <h2>Başvurunuz Alınmıştır</h2>
+    <div class="cizgi"></div>
+    <p class="metin">İlginiz için teşekkür ederiz. Başvurunuz klan yönetimi tarafından değerlendirilecektir.</p>
+    <div class="kod" id="kod"></div>
+    <p class="metin" style="margin-top:10px;font-size:.85rem">Başvuru numaranızı not ediniz.</p>
+    <button type="button" id="donBtn">ANA SAYFAYA DÖN</button>
+  </section>
+</main>
+<footer>İletişim: <a href="https://www.instagram.com/swezrnx/" target="_blank" rel="noopener">Instagram @swezrnx</a><br>ROYAL NEXUS bağımsız bir oyuncu klanıdır; oyunun geliştiricisiyle resmi bağlantısı yoktur.</footer>
+<script>
+"use strict";
+const EPOSTA = "yasinresule@gmail.com";
+const TASLAK = "rn-taslak", SON = "rn-son-gonderim", BEKLEME = 60000;
+const $ = id => document.getElementById(id);
+const form = $("form"), btn = $("gonder"), durum = $("durum");
+const alanlar = Array.from({length:10}, (_, i) => $("f" + (i + 1)));
+let gonderildi = false, mesgul = false;
+
+const depo = {
+  al(k){ try { return localStorage.getItem(k); } catch { return null; } },
+  yaz(k, v){ try { localStorage.setItem(k, v); } catch {} },
+  sil(k){ try { localStorage.removeItem(k); } catch {} }
+};
+
+/* Ekranlar ve geri tuşu */
+function izinli(ekran){
+  if (ekran === "kurallar") return ekran;
+  if (ekran === "basvuru") return $("kabul").checked ? ekran : "kurallar";
+  if (ekran === "sonuc") return gonderildi ? ekran : "anasayfa";
+  return "anasayfa";
+}
+function ciz(ekran){
+  ["anasayfa","kurallar","basvuru","sonuc"].forEach(id => $(id).hidden = id !== ekran);
+  scrollTo(0, 0);
+  const baslik = $(ekran).querySelector("h1,h2");
+  baslik.tabIndex = -1; baslik.focus({preventScroll:true});
+}
+function goster(ekran, degistir){
+  ekran = izinli(ekran);
+  try { history[degistir ? "replaceState" : "pushState"]({ekran}, "", "#" + ekran); } catch {}
+  ciz(ekran);
+}
+addEventListener("popstate", e => ciz(izinli(e.state && e.state.ekran)));
+$("basvurBtn").onclick = $("basvurAlt").onclick = () => goster("kurallar");
+$("kabul").onchange = e => $("ileriBtn").disabled = !e.target.checked;
+$("ileriBtn").onclick = () => goster("basvuru");
+$("anaBtn").onclick = $("donBtn").onclick = () => goster("anasayfa");
+$("geriBtn").onclick = () => goster("kurallar");
+
+/* Doğrulama */
+function hataMetni(el){
+  const v = el.value.trim();
+  if (!v) return el.tagName === "SELECT" ? "Lütfen bir seçenek belirleyiniz." : "Bu alan zorunludur.";
+  switch (el.id) {
+    case "f1": return v.length < 2 ? "En az 2 karakter giriniz." : "";
+    case "f2": return v.length < 3 ? "Oyuncu ID en az 3 karakter olmalıdır." : "";
+    case "f4": return /^[1-9]\d?$/.test(v) ? "" : "Yaşınızı 1-99 arasında rakamla giriniz.";
+    case "f5": return /^@?[A-Za-z0-9._]{1,30}$/.test(v) ? "" : "Geçerli bir kullanıcı adı giriniz (harf, rakam, nokta, alt çizgi).";
+    case "f6": return v.length < 2 ? "Ülke adını giriniz." : "";
+    case "f10": return v.length < 20 ? "Gerekçeniz en az 20 karakter olmalıdır." : "";
+    default: return "";
+  }
+}
+function isaretle(el, mesaj){
+  el.setAttribute("aria-invalid", mesaj ? "true" : "false");
+  $("h" + el.id.slice(1)).textContent = mesaj;
+}
+function guncelle(){
+  const n = alanlar.filter(el => !hataMetni(el)).length;
+  $("cubuk").value = n; $("sayac").textContent = n + " / 10 alan tamamlandı";
+  $("harf").textContent = $("f10").value.length + " / 800";
+}
+function kaydet(){ depo.yaz(TASLAK, JSON.stringify(alanlar.map(el => el.value))); }
+alanlar.forEach(el => {
+  el.addEventListener("input", () => {
+    if (el.getAttribute("aria-invalid") === "true") isaretle(el, hataMetni(el));
+    durum.textContent = ""; $("kopyala").hidden = true;
+    guncelle(); kaydet();
+  });
+  el.addEventListener("blur", () => { if (el.value) isaretle(el, hataMetni(el)); });
+});
+$("onay").onchange = e => { if (e.target.checked) $("honay").textContent = ""; };
+
+function sifirla(){
+  form.reset(); depo.sil(TASLAK);
+  alanlar.forEach(el => isaretle(el, ""));
+  $("honay").textContent = ""; durum.textContent = ""; $("kopyala").hidden = true;
+  guncelle();
+}
+$("temizle").onclick = () => { if (confirm("Formdaki tüm yanıtlar silinsin mi?")) sifirla(); };
+
+/* Gönderim */
+function topla(){
+  const veri = {};
+  alanlar.forEach(el => veri[el.name] = el.value.trim());
+  veri.Instagram = "@" + veri.Instagram.replace(/^@/, "");
+  return veri;
+}
+$("kopyala").onclick = async e => {
+  const metin = "ROYAL NEXUS Başvurusu\n" + Object.entries(topla()).map(([k, v]) => k + ": " + v).join("\n");
+  try { await navigator.clipboard.writeText(metin); e.target.textContent = "KOPYALANDI"; }
+  catch { prompt("Metni kopyalayınız:", metin); }
+  setTimeout(() => e.target.textContent = "BAŞVURU METNİNİ KOPYALA", 2000);
+};
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (mesgul) return;
+  durum.textContent = ""; $("kopyala").hidden = true;
+  let ilk = null;
+  alanlar.forEach(el => { const m = hataMetni(el); isaretle(el, m); if (m && !ilk) ilk = el; });
+  const onayli = $("onay").checked;
+  $("honay").textContent = onayli ? "" : "Göndermek için onay vermelisiniz.";
+  if (!onayli && !ilk) ilk = $("onay");
+  if (ilk) { durum.textContent = "Lütfen işaretli alanları kontrol ediniz."; ilk.focus(); return; }
+  if (form.elements._honey.value) return;
+  const kalan = BEKLEME - (Date.now() - Number(depo.al(SON) || 0));
+  if (kalan > 0 && kalan <= BEKLEME) { durum.textContent = "Yeni bir başvuru için " + Math.ceil(kalan / 1000) + " saniye bekleyiniz."; return; }
+
+  mesgul = true; btn.disabled = true; btn.textContent = "GÖNDERİLİYOR...";
+  const kod = "RN-" + Date.now().toString(36).toUpperCase().slice(-6);
+  const kontrol = new AbortController(), sure = setTimeout(() => kontrol.abort(), 20000);
+  try {
+    if (location.protocol === "file:") throw new Error("dosya");
+    if (navigator.onLine === false) throw new Error("cevrimdisi");
+    const veri = topla();
+    veri["Başvuru No"] = kod;
+    veri._subject = "ROYAL NEXUS | Yeni Başvuru: " + veri["Oyun içi isim"] + " (" + kod + ")";
+    veri._template = "table";
+    veri._honey = "";
+    const r = await fetch("https://formsubmit.co/ajax/" + EPOSTA, {
+      method: "POST",
+      headers: {"Content-Type":"application/json", Accept:"application/json"},
+      body: JSON.stringify(veri),
+      signal: kontrol.signal
+    });
+    const s = await r.json();
+    if (!r.ok || String(s.success) !== "true") throw new Error("red");
+    depo.yaz(SON, String(Date.now()));
+    sifirla(); gonderildi = true;
+    $("kabul").checked = false; $("ileriBtn").disabled = true;
+    $("kod").textContent = kod;
+    goster("sonuc", true);
+  } catch (h) {
+    const neden = h.message === "dosya" ? "Form, dosyadan açıldığında gönderilemez; site internette yayınlanmalıdır."
+      : h.message === "cevrimdisi" ? "İnternet bağlantınız yok."
+      : h.name === "AbortError" ? "Sunucu zamanında yanıt vermedi; başvurunuz ulaşmış olabilir."
+      : "Başvurunuz gönderilemedi.";
+    durum.textContent = neden + " Yanıtlarınız korunuyor. Tekrar deneyiniz veya metni kopyalayıp Instagram @swezrnx adresine iletiniz.";
+    $("kopyala").hidden = false;
+  } finally {
+    clearTimeout(sure); mesgul = false; btn.disabled = false; btn.textContent = "BAŞVURUYU GÖNDER";
+  }
+});
+
+/* Başlangıç: taslağı geri yükle */
+try {
+  const t = JSON.parse(depo.al(TASLAK));
+  if (Array.isArray(t)) alanlar.forEach((el, i) => { if (typeof t[i] === "string") el.value = t[i]; });
+} catch {}
+$("ileriBtn").disabled = !$("kabul").checked;
+guncelle();
+try { history.replaceState({ekran:"anasayfa"}, "", location.pathname + location.search); } catch {}
+</script>
+</body>
+</html>
